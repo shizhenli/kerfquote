@@ -1,0 +1,36 @@
+{
+  "slug": "kerfquote",
+  "siteId": "G02-kerfquote",
+  "brandName": "KerfQuote",
+  "tagline": "Woodworking Material Takeoff & Custom Build Quoting",
+  "niche": "small woodworking shops and custom furniture makers",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/kerfquote",
+  "ga4MeasurementId": "",
+  "productName": "Woodworking Material & Quote Workbook",
+  "productShortName": "Material & Quote Workbook",
+  "productPriceUsd": 15,
+  "checkoutUrl": "https://www.creem.io/payment/prod_3bNot0Z2x3RSqnXHdB44SA",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "editorial-warm",
+  "heroImage": "/images/kerfquote-hero.jpg",
+  "guideSlugs": [
+    "board-foot-lumber-cost-guide",
+    "plywood-sheet-yield-cut-plan"
+  ],
+  "tools": [
+    "/tools/board-foot-calculator/",
+    "/tools/sheet-yield-estimator/",
+    "/tools/shop-rate-calculator/",
+    "/tools/finish-coverage-calculator/"
+  ],
+  "theme": {
+    "bg": "#F8F6F1",
+    "surface": "#FFFFFF",
+    "ink": "#1C2420",
+    "accent": "#1B4D3E",
+    "accent_soft": "#E6F2EE",
+    "secondary": "#9A4A20"
+  }
+}

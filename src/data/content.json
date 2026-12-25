@@ -1,0 +1,2043 @@
+{
+  "slug": "kerfquote",
+  "siteId": "G02-kerfquote",
+  "brandName": "KerfQuote",
+  "designVariant": "editorial-warm",
+  "tagline": "Woodworking Material Takeoff & Custom Build Quoting",
+  "siteUrl": "https://kerfquote.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 15,
+  "checkoutUrl": "https://www.creem.io/payment/prod_3bNot0Z2x3RSqnXHdB44SA",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Woodworking Material & Quote Workbook",
+  "productShortName": "Material & Quote Workbook",
+  "serviceOnly": false,
+  "niche": "small woodworking shops and custom furniture makers",
+  "hero": {
+    "eyebrow": "Material takeoff + quoting for small woodshops",
+    "titleHtml": "Board feet, sheet yield and margin — <em>quoted before the saw starts.</em>",
+    "lead": "KerfQuote turns lumber prices, sheet cut plans, shop hours and finish coverage into one clear project quote — so custom builds stop donating your time.",
+    "primaryCta": "Try the free board-foot calculator",
+    "secondaryCta": "Get the $15 workbook",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for one-person and two-person shops",
+      "Workbook works offline"
+    ],
+    "chip": "Made for custom furniture and cabinetry",
+    "badgeLabel": "Sample project quote",
+    "badgeValue": "$1,284",
+    "badgeNote": "on a cherry desk · 42% margin",
+    "heroAlt": "Cherry desk lumber, cut list and quote summary arranged on a workshop bench"
+  },
+  "seo": {
+    "homeTitle": "Woodworking Material Takeoff & Quote Calculators | KerfQuote",
+    "homeDescription": "Free woodworking calculators for board feet, plywood sheet yield, shop hourly rate and finish coverage — plus a $15 offline Material & Quote Workbook for small shops.",
+    "proKitTitle": "KerfQuote Material & Quote Workbook — $15 Offline Woodworking Pricing Kit",
+    "proKitDescription": "Price custom woodworking jobs with confidence. Four linked worksheets for lumber takeoff, sheet yield, shop rate and finish coverage, plus a client quote builder. One-time $15.",
+    "guidesTitle": "Woodworking Pricing & Material Takeoff Guides | KerfQuote",
+    "guidesDescription": "Original guides for small woodshops: board-foot lumber math, plywood sheet yield, shop rates, finish coverage and quoting custom builds with real numbers."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to quote custom work",
+    "title": "From “that sounds about right” to a quote you can defend.",
+    "lead": "Most small shops lose money in the gap between the material takeoff and the final invoice. KerfQuote puts every board, sheet, hour and finish coat in one place before you send the number.",
+    "beforeTag": "Before KerfQuote",
+    "beforeTitle": "Busy, underpriced, guessing.",
+    "beforeLead": "You price from memory, round up a lumber receipt and hope the hours work out. Offcuts, finish and shop time quietly eat the margin.",
+    "beforeItems": [
+      "Lumber priced by board-foot guess instead of a measured takeoff.",
+      "Plywood sheets bought one at a time because the cut plan lives in your head.",
+      "Shop hours and overhead left out of the quote until the job is done.",
+      "No clear record of which projects actually paid the shop."
+    ],
+    "afterTag": "With KerfQuote",
+    "afterTitle": "Measured, priced, profitable.",
+    "afterLead": "You open one workbook, enter the cut list and shop rate, and get a quote that includes waste, finish and labor before the first cut.",
+    "afterItems": [
+      "Board feet, waste allowance and lumber cost calculated line by line.",
+      "Sheet yield and cut planning that shows how many sheets to buy.",
+      "A shop rate that recovers rent, tools, power and your own pay.",
+      "A client quote and project log that keep the margin visible."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Material & Quote Workbook",
+        "description": "Four linked worksheets: Lumber Takeoff, Sheet Yield Planner, Shop Rate Builder and Project Quote Log.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Lumber & Sheet Price Starter",
+        "description": "Common hardwood, softwood, plywood and MDF lines with editable board-foot and sheet costs.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Print-Ready Client Quote",
+        "description": "A clean quote sheet with materials, labor, finish, lead time and deposit wording.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Cut-Plan & Formula Card",
+        "description": "A one-page reference for board feet, sheet yield, finish coverage and shop rate math.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Pro Workbook preview",
+    "title": "See the workbook before you buy it.",
+    "lead": "Click through the four real worksheets. This is the same formula-linked structure you get in the Material & Quote Workbook — built to be opened, understood and used on the next commission.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "A calm command center for every commission.",
+    "sideLead": "No blank tabs. No mystery formulas. Enter the cut list, check sheet yield, set your shop rate and turn the numbers into a client quote.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a CSV price starter, a print-ready client quote and a one-page formula card for the bench.",
+    "imageAlt": "Illustrated preview of the KerfQuote Material and Quote Workbook with four linked worksheet tabs",
+    "tabs": [
+      {
+        "key": "takeoff",
+        "label": "Lumber Takeoff",
+        "sheetTitle": "Lumber_Takeoff.xlsx · Cherry writing desk · Q-1042",
+        "columns": [
+          "Part",
+          "Pieces",
+          "Size (in)",
+          "Board ft",
+          "Cost"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Desk top glue-up",
+            "5",
+            "8/4 × 7 × 66",
+            "38.5",
+            "$481.25"
+          ],
+          [
+            "Aprons",
+            "4",
+            "4/4 × 4 × 48",
+            "6.4",
+            "$48.00"
+          ],
+          [
+            "Drawer sides",
+            "6",
+            "4/4 × 5 × 18",
+            "4.5",
+            "$37.13"
+          ],
+          [
+            "Legs",
+            "4",
+            "8/4 × 3 × 30",
+            "6.0",
+            "$75.00"
+          ]
+        ],
+        "highlight": [
+          "Project total",
+          "23 pcs",
+          "—",
+          "55.4",
+          "$641.38"
+        ],
+        "footer": "Waste allowance set to 20% for grain matching and snipe.",
+        "pill": "55.4 bf · $641.38"
+      },
+      {
+        "key": "yield",
+        "label": "Sheet Yield",
+        "sheetTitle": "Sheet_Yield.xlsx · 3/4 walnut ply · 8 cabinet panels",
+        "columns": [
+          "Sheet",
+          "Parts nested",
+          "Part area",
+          "Waste",
+          "Sheet cost"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Sheet 1",
+            "4",
+            "25.1 sq ft",
+            "6.9 sq ft",
+            "$186.00"
+          ],
+          [
+            "Sheet 2",
+            "3",
+            "18.6 sq ft",
+            "13.4 sq ft",
+            "$186.00"
+          ],
+          [
+            "Sheet 3",
+            "1",
+            "6.2 sq ft",
+            "25.8 sq ft",
+            "$186.00"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "8 parts",
+          "49.9 sq ft",
+          "46.1 sq ft",
+          "$558.00"
+        ],
+        "footer": "48 × 96 sheets, 0.5 in edge trim and 0.125 in saw kerf applied.",
+        "pill": "52% material yield"
+      },
+      {
+        "key": "rate",
+        "label": "Shop Rate",
+        "sheetTitle": "Shop_Rate_Builder.xlsx · 2026 overhead model",
+        "columns": [
+          "Cost bucket",
+          "Monthly",
+          "Annual",
+          "Per billable hr"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Rent + utilities",
+            "$1,250",
+            "$15,000",
+            "$11.65"
+          ],
+          [
+            "Owner draw",
+            "$3,800",
+            "$45,600",
+            "$35.40"
+          ],
+          [
+            "Tools + machine reserve",
+            "$250",
+            "$3,000",
+            "$2.33"
+          ],
+          [
+            "Software + insurance",
+            "$600",
+            "$7,200",
+            "$5.59"
+          ]
+        ],
+        "highlight": [
+          "Base rate before load",
+          "$5,900",
+          "$70,800",
+          "$54.97"
+        ],
+        "footer": "Consumables 8%, profit buffer 15% and tax set-aside 25% are applied on the Shop Rate tab.",
+        "pill": "$91.03/hr target"
+      },
+      {
+        "key": "quote",
+        "label": "Quote & Margin",
+        "sheetTitle": "Project_Quote_Log.xlsx · Q4 2026",
+        "columns": [
+          "Project",
+          "Quoted",
+          "Direct cost",
+          "Net profit",
+          "Margin"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Cherry writing desk",
+            "$1,284",
+            "$744",
+            "$540",
+            "42.1%"
+          ],
+          [
+            "Oak floating shelves",
+            "$860",
+            "$512",
+            "$348",
+            "40.5%"
+          ],
+          [
+            "Maple kitchen island",
+            "$2,450",
+            "$1,493",
+            "$957",
+            "39.1%"
+          ],
+          [
+            "Walnut media console",
+            "$1,980",
+            "$1,236",
+            "$744",
+            "37.6%"
+          ]
+        ],
+        "highlight": [
+          "Q4 total",
+          "$6,574",
+          "$3,985",
+          "$2,589",
+          "39.4%"
+        ],
+        "footer": "Profit is shown after lumber, sheet goods, finish, consumables and shop labor.",
+        "pill": "39.4% Q4 margin"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Do I need Excel, Google Sheets or special software?",
+      "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The price starter is a plain .csv and the quote template and formula card are PDFs. No macros, add-ins or paid software are required."
+    },
+    {
+      "q": "Is this a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $15. There are no monthly fees, per-project charges or hidden renewals. The free web calculators stay free, and your workbook files are yours to keep and use offline."
+    },
+    {
+      "q": "Will it work for my own lumber prices and shop rate?",
+      "a": "Yes. Replace the example rows with your supplier prices, sheet costs, waste allowance and shop overhead. The linked formulas recalculate board feet, sheet yield, hourly rate, finish coverage and the client quote, so the workbook matches the way your shop actually buys and builds."
+    },
+    {
+      "q": "Is the workbook useful if I already quote jobs?",
+      "a": "It is built for small shops already taking paid commissions. Use it to check whether a quoted job is actually profitable, to stop pricing plywood and finish from memory, and to compare quoted revenue with direct cost across a quarter so you can see which kinds of work deserve more of your calendar."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you are unsure how to set up your lumber prices or shop rate, email support and we will help you get the workbook running. A one-page formula card is included for quick reference at the bench."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A calmer way to quote custom work.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding spreadsheets, the workbook is $15 once — and it is yours to keep.",
+    "cardEyebrow": "KerfQuote Material & Quote Workbook",
+    "cardTitle": "Everything you need to take off, price and quote.",
+    "cardLead": "A complete offline system for small woodshops: lumber takeoff, sheet yield, shop rate, finish coverage and project margin.",
+    "note": "No subscription. No per-project fees. Works offline.",
+    "features": [
+      "4-tab Material & Quote Workbook (.xlsx)",
+      "Lumber & sheet price starter (.csv) with editable costs",
+      "Client quote sheet with materials, labor, finish and deposit lines",
+      "Shop rate builder with overhead, consumables, profit buffer and tax",
+      "Print-ready client quote + one-page formula card (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Workbook — $15",
+    "guarantee": "14-day money-back guarantee. If the workbook does not fit your workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Material & Quote Workbook",
+    "heroEyebrow": "KerfQuote Material & Quote Workbook",
+    "heroTitle": "Quote every commission like a calm, organized shop.",
+    "heroLead": "Stop rebuilding a takeoff sheet for every project. Get one offline workbook that keeps lumber costs, sheet yield, shop hours, finish coverage and client quotes in sync — built for small woodworking shops and custom furniture makers.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-project charges. 14-day money-back guarantee.",
+    "cta": "Get the Workbook — $15",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: lumber takeoff, sheet yield planning, shop rate building and a project quote log that shows what you kept.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from enquiry to a confident quote.",
+    "stepsLead": "Set it up once with your lumber prices, sheet costs and shop rate. After that, every new commission is a short update instead of a blank spreadsheet.",
+    "steps": [
+      {
+        "title": "Update your material prices",
+        "description": "Replace the example rows with your supplier's board-foot prices and sheet costs. The takeoff and yield tabs remember the math for every future job."
+      },
+      {
+        "title": "Build the cut list and check yield",
+        "description": "Enter parts, sheet size, kerf and grain lock. See board feet, sheets to buy, material yield and the real cost before you commit to a price."
+      },
+      {
+        "title": "Quote, deposit and track the margin",
+        "description": "Turn the numbers into a client quote with labor, finish and deposit terms, then log the paid job so your quarterly margin reflects what you actually kept."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $15 workbook.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them on every commission.",
+    "compareEyebrow": "Free tools vs Pro Workbook",
+    "compareTitle": "Free tools solve the moment. The workbook runs the quarter.",
+    "compareLead": "The free web calculators stay free. The workbook is for shops that want a repeatable, offline system that remembers every price, sheet and quote.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Workbook · $15"
+    ],
+    "compareRows": [
+      [
+        "Lumber takeoff",
+        "Board-foot and cost calculator one board at a time",
+        "Lumber Takeoff tab that totals a whole cut list with waste"
+      ],
+      [
+        "Sheet goods",
+        "One sheet-yield estimate at a time",
+        "Sheet Yield Planner with cut layout, kerf, trim and sheets to buy"
+      ],
+      [
+        "Shop rate",
+        "Hourly rate calculator with overhead and profit inputs",
+        "Shop Rate Builder with rent, pay, tools, consumables and tax"
+      ],
+      [
+        "Finish costing",
+        "Coverage calculator for one finish schedule",
+        "Finish coverage reference plus finish lines inside the quote sheet"
+      ],
+      [
+        "Client quotes",
+        "Copy-ready summary text from the calculator",
+        "Client quote sheet with materials, labor, finish, lead time and deposit"
+      ],
+      [
+        "Quarter margin",
+        "Not included",
+        "Project Quote Log with revenue, direct cost, net profit and margin"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$15 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Workbook questions",
+    "faqTitle": "A few things buyers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The main workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The price starter is a plain .csv, and the quote sheet and formula card are PDFs. No macros, add-ins or paid software are required."
+      },
+      {
+        "q": "Is the workbook beginner-friendly?",
+        "a": "Yes. The workbook is pre-built: you edit your material prices, cut list and shop rate rather than writing formulas. The one-page formula card walks through the main calculations, and the free web calculators are there if you want to practise the numbers first."
+      },
+      {
+        "q": "Can I use the templates for my woodworking business?",
+        "a": "Yes. Your purchase includes a license to use the templates for your own woodworking business and client quotes. You may not resell, share or redistribute the template files themselves. The full license terms are in the Terms of Service."
+      },
+      {
+        "q": "How is the workbook different from the free calculators?",
+        "a": "The free tools answer one question at a time. The workbook keeps your material price library, cut list, sheet yield, shop rate, client quotes and job log in one linked offline file, so you are not re-entering the same costs for every commission."
+      },
+      {
+        "q": "Does it handle sheet goods and finish costs?",
+        "a": "Yes. The Sheet Yield Planner covers common sheet sizes, kerf, edge trim and grain lock, and the Finish tab covers oil, hardwax, lacquer, water-based poly and shellac. The client quote includes separate lines for materials, labor, finishing and deposit terms."
+      }
+    ],
+    "buyTitle": "Get the KerfQuote Material & Quote Workbook",
+    "buyLead": "Everything you need to take off, price, quote and track custom woodworking jobs — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab lumber takeoff, sheet yield, shop rate and quote workbook (.xlsx)",
+      "Lumber & sheet price starter (.csv) and two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "board-foot-calculator",
+      "name": "Board-Foot & Lumber Cost Calculator",
+      "navLabel": "Board-Foot Calculator",
+      "navHint": "Lumber cost and project quote",
+      "cardTitle": "Board-Foot & Lumber Cost Calculator",
+      "cardDescription": "Price boards by board-foot, add waste, finishing and shop labor, then get a margin-safe quote.",
+      "cardCta": "Cost a board",
+      "icon": "ruler",
+      "seoTitle": "Board-Foot & Lumber Cost Calculator (Free) | KerfQuote",
+      "seoDescription": "Free board-foot calculator for woodworkers: convert thickness, width, length and pieces into board feet, add waste and finishing, and get a margin-safe project quote.",
+      "eyebrow": "Free woodshop tool",
+      "heroTitle": "Board-Foot & Lumber Cost Calculator",
+      "heroLead": "Turn a cut list into board feet, real lumber cost and a margin-safe quote in seconds.",
+      "metaPills": [
+        "No sign-up",
+        "Live quote",
+        "Works on mobile"
+      ],
+      "intro": "Lumber is sold by board foot, but most projects are planned in inches and pieces. This calculator converts your parts list into board feet, applies a waste allowance, adds finishing and shop labor, and shows the quote you need to protect your margin.",
+      "formulaTitle": "How the board-foot quote is built",
+      "formulaLead": "Four pieces of math turn raw dimensions into a price you can defend. Change any input above and every figure updates.",
+      "formulas": [
+        {
+          "label": "Board feet per piece",
+          "code": "(Thickness in ÷ 12) × Width in × Length in ÷ 12",
+          "note": "Example: 8/4 × 7 in × 66 in = 6.42 bf per piece before waste."
+        },
+        {
+          "label": "Net board feet",
+          "code": "Gross board feet × (1 + Waste % ÷ 100)",
+          "note": "Waste covers snipe, defects, trim and grain matching. 15–25% is typical for hardwood."
+        },
+        {
+          "label": "Direct cost",
+          "code": "Lumber + Finishing + (Shop hours × Rate × Rush factor)",
+          "note": "Finishing adds $2.25 per board foot when enabled; rush adds 15% to labor."
+        },
+        {
+          "label": "Margin-safe quote",
+          "code": "Direct cost ÷ (1 − Target margin % ÷ 100)",
+          "note": "A 35% margin on price means dividing by 0.65, not multiplying by 1.35."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Board feet per piece",
+            "Thickness × Width × Length ÷ 144",
+            "1.5 × 9 × 84 ÷ 144 = 7.88 bf"
+          ],
+          [
+            "Gross board feet",
+            "Board feet per piece × Pieces",
+            "7.88 × 4 = 31.50 bf"
+          ],
+          [
+            "Net board feet",
+            "Gross × (1 + waste %)",
+            "31.50 × 1.20 = 37.80 bf"
+          ],
+          [
+            "Lumber cost",
+            "Net bf × Price per bf",
+            "37.80 × $12.50 = $472.50"
+          ],
+          [
+            "Finishing allowance",
+            "Net bf × $2.25 (when enabled)",
+            "37.80 × $2.25 = $85.05"
+          ],
+          [
+            "Shop labor",
+            "Hours × Hourly rate × Rush factor",
+            "6 × $55 = $330.00"
+          ],
+          [
+            "Direct cost",
+            "Lumber + finishing + labor",
+            "$472.50 + $85.05 + $330.00 = $887.55"
+          ],
+          [
+            "Suggested quote",
+            "Direct cost ÷ (1 − margin)",
+            "$887.55 ÷ 0.65 = $1,365.46"
+          ]
+        ]
+      },
+      "howToTitle": "How to cost a board list without missing a cost",
+      "steps": [
+        "Measure each part in inches and enter the finished cut size, not the nominal 1x or 2x label from the rack.",
+        "Use a waste allowance of 15% for painted softwood, 20% for hardwood with figure and 25% when grain matching matters.",
+        "Enter the price your lumber yard actually charges per board foot, including the grade you intend to buy.",
+        "Turn on finishing only if your quote includes sanding, stain and topcoat, and add those finishing hours to shop hours.",
+        "Pick a target margin you can defend. 30–40% is common for small custom shops after labor is already paid."
+      ],
+      "notes": [
+        {
+          "heading": "Why board feet still matter in a small shop",
+          "body": "Board feet are the common language between the lumber yard and your quote. Even if you buy by the piece or by the pack, converting to board feet gives you a cost per unit you can compare across suppliers, species and grades. It also makes it obvious when a client changes a 1-inch top to 8/4 stock: the thickness doubles the material cost before anything else changes."
+        },
+        {
+          "heading": "Common board-foot mistakes",
+          "body": "The two most common errors are using nominal thickness instead of rough thickness and forgetting the waste allowance. A 1-inch board is 4/4, or 1.00 in rough; a 2-inch board is 8/4, or 2.00 in rough. Enter the thickness you are actually buying. Waste is not padding: it is the trim, snipe, knots and grain mismatch that stand between the board on the rack and the finished part."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is a board foot the same as a linear foot?",
+          "a": "No. A linear foot is a length with no width or thickness. One board foot is 144 cubic inches: 1 in thick × 12 in wide × 12 in long. A wider or thicker board contains more than one board foot in the same length."
+        },
+        {
+          "q": "What waste percentage should I use for hardwood?",
+          "a": "Use 15% for straight-grained painted or simple parts, 20% for most furniture projects and 25% or more when you need matching figure, long clear runs or defect-free faces. Review your offcut pile after a few jobs; it shows which number matches your work."
+        },
+        {
+          "q": "Should I include finishing in the lumber calculator?",
+          "a": "Yes, if the quote includes finishing. The calculator adds a $2.25 per board foot allowance for sanding and finishing materials when the box is checked, and you should also add the finishing hours to shop hours. If the client finishes the piece, leave it off."
+        }
+      ],
+      "calc": {
+        "title": "Board-Foot & Lumber Cost Calculator",
+        "subtitle": "Cut list to lumber cost and a margin-safe quote.",
+        "kicker": "Project quote",
+        "note": "Enter rough thickness, actual width and finished length. The quote includes waste, finishing and labor before margin.",
+        "presets": [
+          {
+            "key": "walnut-table",
+            "label": "Walnut dining table",
+            "values": {
+              "pieces": 4,
+              "thickness": "2",
+              "width": 9,
+              "length": 84,
+              "wastePct": 20,
+              "pricePerBf": 12.5,
+              "shopHours": 6,
+              "hourlyRate": 55,
+              "targetMargin": 35,
+              "rush": false,
+              "finish": true
+            }
+          },
+          {
+            "key": "oak-shelves",
+            "label": "Oak built-in shelves",
+            "values": {
+              "pieces": 6,
+              "thickness": "1",
+              "width": 10,
+              "length": 48,
+              "wastePct": 15,
+              "pricePerBf": 6.5,
+              "shopHours": 2.5,
+              "hourlyRate": 45,
+              "targetMargin": 32,
+              "rush": false,
+              "finish": true
+            }
+          },
+          {
+            "key": "maple-board",
+            "label": "Maple cutting boards",
+            "values": {
+              "pieces": 12,
+              "thickness": "1.5",
+              "width": 2.5,
+              "length": 24,
+              "wastePct": 25,
+              "pricePerBf": 8,
+              "shopHours": 1.5,
+              "hourlyRate": 40,
+              "targetMargin": 40,
+              "rush": false,
+              "finish": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "pieces",
+            "label": "Pieces",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 200,
+            "step": 1,
+            "hint": "How many parts of this size"
+          },
+          {
+            "key": "thickness",
+            "label": "Rough thickness",
+            "type": "select",
+            "default": "2",
+            "options": [
+              {
+                "value": "0.5",
+                "label": "1/2 in (4/8)"
+              },
+              {
+                "value": "0.75",
+                "label": "3/4 in (6/8)"
+              },
+              {
+                "value": "1",
+                "label": "1 in (4/4)"
+              },
+              {
+                "value": "1.25",
+                "label": "1-1/4 in (5/4)"
+              },
+              {
+                "value": "1.5",
+                "label": "1-1/2 in (6/4)"
+              },
+              {
+                "value": "2",
+                "label": "2 in (8/4)"
+              },
+              {
+                "value": "2.5",
+                "label": "2-1/2 in (10/4)"
+              },
+              {
+                "value": "3",
+                "label": "3 in (12/4)"
+              },
+              {
+                "value": "4",
+                "label": "4 in (16/4)"
+              }
+            ]
+          },
+          {
+            "key": "width",
+            "label": "Width",
+            "type": "number",
+            "default": 9,
+            "min": 0.5,
+            "step": 0.25,
+            "unit": "in"
+          },
+          {
+            "key": "length",
+            "label": "Length",
+            "type": "number",
+            "default": 84,
+            "min": 1,
+            "step": 0.5,
+            "unit": "in"
+          },
+          {
+            "key": "wastePct",
+            "label": "Waste allowance",
+            "type": "range",
+            "default": 20,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "pricePerBf",
+            "label": "Lumber price",
+            "type": "number",
+            "default": 12.5,
+            "min": 0,
+            "step": 0.25,
+            "prefix": "$",
+            "unit": "/bf"
+          },
+          {
+            "key": "shopHours",
+            "label": "Shop hours",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "step": 0.25,
+            "unit": "h"
+          },
+          {
+            "key": "hourlyRate",
+            "label": "Shop hourly rate",
+            "type": "number",
+            "default": 55,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "unit": "/h"
+          },
+          {
+            "key": "targetMargin",
+            "label": "Target margin",
+            "type": "range",
+            "default": 35,
+            "min": 0,
+            "max": 70,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "rush",
+            "label": "Rush scheduling",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds 15% to labor for weekend or rush work."
+          },
+          {
+            "key": "finish",
+            "label": "Include finishing allowance",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Adds $2.25 per board foot for stain, topcoat and sanding materials."
+          }
+        ],
+        "compute": "var t=Number(v.thickness),w=Number(v.width),l=Number(v.length),pcs=Math.max(1,Number(v.pieces));var bfPer=t*w*l/144;var gross=bfPer*pcs;var net=gross*(1+Math.max(0,Number(v.wastePct))/100);var lumber=net*Math.max(0,Number(v.pricePerBf));var finishCost=v.finish?net*2.25:0;var labor=Math.max(0,Number(v.shopHours))*Math.max(0,Number(v.hourlyRate))*(v.rush?1.15:1);var direct=lumber+finishCost+labor;var margin=Math.min(70,Math.max(0,Number(v.targetMargin)));var quote=direct/(1-margin/100);var profit=quote-direct;return {quote:quote,netBf:net,directCost:direct,profit:profit,bfPerPiece:bfPer,grossBf:gross,lumberCost:lumber,finishCost:finishCost,laborCost:labor,marginPct:quote>0?profit/quote*100:0};",
+        "results": [
+          {
+            "key": "quote",
+            "label": "Suggested client quote",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Direct cost divided by 1 minus target margin"
+          },
+          {
+            "key": "netBf",
+            "label": "Net board feet",
+            "format": "number",
+            "digits": 1,
+            "sub": "Includes waste allowance"
+          },
+          {
+            "key": "directCost",
+            "label": "Direct cost",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Lumber, finish and labor"
+          },
+          {
+            "key": "profit",
+            "label": "Gross profit",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Before tax and selling costs"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "grossBf",
+            "label": "Gross board feet",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "lumberCost",
+            "label": "Lumber cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "finishCost",
+            "label": "Finishing allowance",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "laborCost",
+            "label": "Shop labor",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "directCost",
+            "label": "Direct cost",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "profit",
+            "label": "Gross profit",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.directCost > 0 && m.laborCost / m.directCost > 0.55",
+            "level": "info",
+            "text": "Labor is more than half of direct cost. That is normal for custom work — make sure the target margin covers the admin time around the build."
+          },
+          {
+            "when": "v.wastePct >= 25",
+            "level": "warn",
+            "text": "A waste allowance of 25% or more is worth checking. Confirm the quote uses enough stock for grain matching without pricing a whole extra board by habit."
+          },
+          {
+            "when": "v.targetMargin < 20",
+            "level": "warn",
+            "text": "A margin below 20% leaves little room for callbacks, delivery or a small mistake. Raise the margin or remove finishing from the scope."
+          },
+          {
+            "when": "m.netBf > 0",
+            "level": "ok",
+            "text": "Board footage is calculated from rough thickness. Keep the supplier's grade and price updated so the quote reflects today's yard price."
+          }
+        ],
+        "copy": {
+          "title": "KERFQUOTE — BOARD-FOOT ESTIMATE",
+          "lines": [
+            "Pieces: {pieces} at {thickness} in rough thickness × {width} in wide × {length} in long",
+            "Net board feet (with {wastePct}% waste): {netBf} bf",
+            "Lumber cost: {lumberCost}",
+            "Finishing allowance: {finishCost}",
+            "Shop labor: {laborCost}",
+            "Direct cost: {directCost}",
+            "Suggested client quote at {targetMargin}% margin: {quote}",
+            "Estimated gross profit: {profit}"
+          ],
+          "footer": "Quote valid for 14 days. Lumber prices subject to yard confirmation at order time."
+        }
+      }
+    },
+    {
+      "slug": "sheet-yield-estimator",
+      "name": "Plywood Sheet Yield & Waste Estimator",
+      "navLabel": "Sheet Yield Calculator",
+      "navHint": "Cut layout, sheets and waste",
+      "cardTitle": "Plywood Sheet Yield & Waste Estimator",
+      "cardDescription": "Estimate parts per sheet, sheets to buy, material yield and cost before you cut expensive plywood.",
+      "cardCta": "Plan a sheet",
+      "icon": "sheet",
+      "seoTitle": "Plywood Sheet Yield & Cut Plan Calculator (Free) | KerfQuote",
+      "seoDescription": "Free plywood sheet yield calculator: enter sheet size, part size, quantity, kerf and grain lock to see parts per sheet, sheets needed, material yield and waste cost.",
+      "eyebrow": "Free cut-planning tool",
+      "heroTitle": "Plywood Sheet Yield & Waste Estimator",
+      "heroLead": "See how many parts fit on each sheet, how many sheets to buy and what the offcuts really cost.",
+      "metaPills": [
+        "No sign-up",
+        "Kerf + grain lock",
+        "Works on mobile"
+      ],
+      "intro": "Sheet goods are easy to misprice because the offcut pile is invisible until the job is over. This estimator lays out rectangular parts on standard sheets with kerf and edge trim, then reports parts per sheet, sheets to buy, material yield and the true waste cost.",
+      "formulaTitle": "The sheet-yield formula",
+      "formulaLead": "The estimator uses a grid layout, not a perfect nesting solver. It gives a conservative planning number that is quick to check by hand.",
+      "formulas": [
+        {
+          "label": "Usable sheet area",
+          "code": "(Sheet width − 2 × Edge trim) × (Sheet length − 2 × Edge trim)",
+          "note": "Trim removes damaged edges and factory flaws before layout."
+        },
+        {
+          "label": "Parts per sheet (grain-locked)",
+          "code": "Floor(Usable width ÷ (Part width + Kerf)) × Floor(Usable length ÷ (Part length + Kerf))",
+          "note": "Grain-locked parts may not be rotated, so the grid keeps their direction."
+        },
+        {
+          "label": "Sheets needed",
+          "code": "Ceiling(Quantity ÷ Parts per sheet)",
+          "note": "Always round up to a whole sheet."
+        },
+        {
+          "label": "Material yield",
+          "code": "Total part area ÷ Total sheet area × 100",
+          "note": "Waste is everything left on the sheet: kerf, trim, offcuts and spare parts."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Usable width",
+            "Sheet width − 2 × Trim",
+            "48 − 1 = 47 in"
+          ],
+          [
+            "Parts across",
+            "Floor(Usable width ÷ (Part width + Kerf))",
+            "Floor(47 ÷ 14.125) = 3 across"
+          ],
+          [
+            "Parts along",
+            "Floor(Usable length ÷ (Part length + Kerf))",
+            "Floor(95 ÷ 20.125) = 4 along"
+          ],
+          [
+            "Parts per sheet",
+            "Across × Along",
+            "3 × 4 = 12 parts"
+          ],
+          [
+            "Sheets needed",
+            "Ceiling(8 ÷ 12)",
+            "1 sheet"
+          ],
+          [
+            "Material used",
+            "Parts × Part area",
+            "8 × 280 sq in = 2,240 sq in"
+          ],
+          [
+            "Material yield",
+            "Used ÷ Sheet area × 100",
+            "2,240 ÷ 4,608 × 100 = 48.6%"
+          ],
+          [
+            "Sheet cost",
+            "Sheets × Price per sheet",
+            "1 × $62 = $62.00"
+          ]
+        ]
+      },
+      "howToTitle": "How to plan a sheet-goods cut list",
+      "steps": [
+        "Start from the actual sheet size in your supplier's catalog, not the nominal size on the rack label.",
+        "Measure finished parts, then add kerf to each part when checking the layout; the calculator does this for you.",
+        "Keep grain lock on for visible faces, doors and drawer fronts; switch it off only for hidden or painted parts that can rotate.",
+        "Use edge trim for sheets that arrive with rough, damaged or banded edges.",
+        "Add an extra sheet when parts need matched grain or when a mistake would stop the job."
+      ],
+      "notes": [
+        {
+          "heading": "Why a simple grid beats a perfect nesting tool on most small jobs",
+          "body": "A perfect nesting optimiser can squeeze a few extra percent from a sheet, but it can also produce a cut plan that is slow to set up on a small table saw or frustrating to repeat. The grid method mirrors the way a small shop breaks down sheet goods with a panel saw or track saw: repeated strips, repeated crosscuts. It is conservative, repeatable and easy to explain to a client."
+        },
+        {
+          "heading": "Kerf, trim and grain direction",
+          "body": "Kerf is the width of the saw cut. A cabinet saw may remove about 3 mm or 1/8 in per cut, while a track saw can be similar or slightly wider. Edge trim covers the rough factory edge and any handling damage. Grain lock matters most on face frames, doors and drawer fronts; rotating a part to fit more pieces may save a sheet but create mismatched grain on the finished project."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many sheets of plywood do I need for 8 cabinet panels?",
+          "a": "It depends on part size, sheet size and grain lock. For eight panels of 14 in × 20 in on 48 in × 96 in sheets with 0.5 in trim and 1/8 in kerf, this calculator fits 12 parts per sheet, so one sheet covers the job with parts to spare. Always confirm your panel dimensions before ordering."
+        },
+        {
+          "q": "What is a good material yield percentage for plywood?",
+          "a": "On cabinet and furniture parts, 50–75% is a healthy range once kerf, trim and offcuts are counted. Lower yield is not automatically wasteful; a large part or a grain-matched set can force more offcuts. What matters is that the quote prices the sheets you actually buy."
+        },
+        {
+          "q": "Does the estimator account for saw kerf?",
+          "a": "Yes. Kerf is added to both part dimensions when calculating how many parts fit across and along the sheet. Increase kerf if your blade or track saw removes a wider cut, and remember that every additional crosscut removes another strip of material."
+        }
+      ],
+      "calc": {
+        "title": "Plywood Sheet Yield & Waste Estimator",
+        "subtitle": "Parts, sheets and waste for real sheet goods.",
+        "kicker": "Sheet plan",
+        "note": "The estimator uses a rectangular grid with kerf and edge trim. Check the layout before cutting expensive veneer.",
+        "presets": [
+          {
+            "key": "cabinet-panels",
+            "label": "8 cabinet panels",
+            "values": {
+              "sheetWidth": "48",
+              "sheetLength": "96",
+              "partWidth": 14,
+              "partLength": 20,
+              "quantity": 8,
+              "kerf": 0.125,
+              "trim": 0.5,
+              "pricePerSheet": 62,
+              "sheetsOnHand": 1,
+              "grainLock": true
+            }
+          },
+          {
+            "key": "desk-parts",
+            "label": "Walnut desk parts",
+            "values": {
+              "sheetWidth": "48",
+              "sheetLength": "96",
+              "partWidth": 22,
+              "partLength": 34,
+              "quantity": 5,
+              "kerf": 0.125,
+              "trim": 0.5,
+              "pricePerSheet": 186,
+              "sheetsOnHand": 1,
+              "grainLock": true
+            }
+          },
+          {
+            "key": "shop-jigs",
+            "label": "Painted jig parts",
+            "values": {
+              "sheetWidth": "48",
+              "sheetLength": "96",
+              "partWidth": 12,
+              "partLength": 16,
+              "quantity": 20,
+              "kerf": 0.125,
+              "trim": 0.5,
+              "pricePerSheet": 38,
+              "sheetsOnHand": 0,
+              "grainLock": false
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "sheetWidth",
+            "label": "Sheet width",
+            "type": "select",
+            "default": "48",
+            "options": [
+              {
+                "value": "48",
+                "label": "48 in"
+              },
+              {
+                "value": "60",
+                "label": "60 in"
+              },
+              {
+                "value": "96",
+                "label": "96 in"
+              },
+              {
+                "value": "120",
+                "label": "120 in"
+              }
+            ]
+          },
+          {
+            "key": "sheetLength",
+            "label": "Sheet length",
+            "type": "select",
+            "default": "96",
+            "options": [
+              {
+                "value": "96",
+                "label": "96 in"
+              },
+              {
+                "value": "120",
+                "label": "120 in"
+              },
+              {
+                "value": "144",
+                "label": "144 in"
+              }
+            ]
+          },
+          {
+            "key": "partWidth",
+            "label": "Part width",
+            "type": "number",
+            "default": 14,
+            "min": 1,
+            "step": 0.25,
+            "unit": "in"
+          },
+          {
+            "key": "partLength",
+            "label": "Part length",
+            "type": "number",
+            "default": 20,
+            "min": 1,
+            "step": 0.25,
+            "unit": "in"
+          },
+          {
+            "key": "quantity",
+            "label": "Parts needed",
+            "type": "number",
+            "default": 8,
+            "min": 1,
+            "max": 500,
+            "step": 1
+          },
+          {
+            "key": "kerf",
+            "label": "Saw kerf",
+            "type": "number",
+            "default": 0.125,
+            "min": 0,
+            "max": 0.5,
+            "step": 0.005,
+            "unit": "in",
+            "hint": "Width of the saw cut"
+          },
+          {
+            "key": "trim",
+            "label": "Edge trim",
+            "type": "number",
+            "default": 0.5,
+            "min": 0,
+            "max": 2,
+            "step": 0.25,
+            "unit": "in",
+            "hint": "Trimmed from each edge"
+          },
+          {
+            "key": "pricePerSheet",
+            "label": "Price per sheet",
+            "type": "number",
+            "default": 62,
+            "min": 0,
+            "step": 0.5,
+            "prefix": "$"
+          },
+          {
+            "key": "sheetsOnHand",
+            "label": "Sheets on hand",
+            "type": "number",
+            "default": 1,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "sh"
+          },
+          {
+            "key": "grainLock",
+            "label": "Grain-locked parts",
+            "type": "checkbox",
+            "default": true,
+            "hint": "Parts cannot be rotated. Keep direction for veneer faces, doors and drawer fronts."
+          }
+        ],
+        "compute": "var sw=Number(v.sheetWidth),sl=Number(v.sheetLength),pw=Math.max(0.1,Number(v.partWidth)),pl=Math.max(0.1,Number(v.partLength)),qty=Math.max(1,Math.round(Number(v.quantity))),kerf=Math.max(0,Number(v.kerf)),trim=Math.max(0,Number(v.trim));var uw=Math.max(0,sw-2*trim),ul=Math.max(0,sl-2*trim);var across=Math.floor(uw/(pw+kerf));var along=Math.floor(ul/(pl+kerf));var perA=across*along;var acrossR=Math.floor(uw/(pl+kerf));var alongR=Math.floor(ul/(pw+kerf));var perB=acrossR*alongR;var perSheet=v.grainLock?perA:Math.max(perA,perB);perSheet=Math.max(0,perSheet);var sheets=perSheet>0?Math.ceil(qty/perSheet):0;var partArea=pw*pl*qty;var sheetArea=sw*sl;var usedArea=sheets*sheetArea;var yieldPct=usedArea>0?partArea/usedArea*100:0;var wasteSqFt=Math.max(0,usedArea-partArea)/144;var cost=sheets*Math.max(0,Number(v.pricePerSheet));var costPerPart=qty>0?cost/qty:0;var extraSheets=Math.max(0,sheets-Math.max(0,Math.round(Number(v.sheetsOnHand))));var buyCost=extraSheets*Math.max(0,Number(v.pricePerSheet));return {cost:cost,sheetsNeeded:sheets,partsPerSheet:perSheet,yieldPct:yieldPct,costPerPart:costPerPart,extraSheets:extraSheets,buyCost:buyCost,wasteSqFt:wasteSqFt,partAreaSqFt:partArea/144,sheetAreaSqFt:usedArea/144};",
+        "results": [
+          {
+            "key": "cost",
+            "label": "Sheet goods cost",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Sheets needed × price per sheet"
+          },
+          {
+            "key": "sheetsNeeded",
+            "label": "Sheets to buy",
+            "format": "integer",
+            "sub": "Whole sheets, rounded up"
+          },
+          {
+            "key": "partsPerSheet",
+            "label": "Parts per sheet",
+            "format": "integer",
+            "sub": "Grid layout with kerf and trim"
+          },
+          {
+            "key": "yieldPct",
+            "label": "Material yield",
+            "format": "percent",
+            "digits": 1,
+            "sub": "Part area divided by sheet area"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "partAreaSqFt",
+            "label": "Part area (sq ft)",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "sheetAreaSqFt",
+            "label": "Sheet area used (sq ft)",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "wasteSqFt",
+            "label": "Waste and offcuts (sq ft)",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "costPerPart",
+            "label": "Sheet cost per part",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "extraSheets",
+            "label": "Extra sheets to buy",
+            "format": "integer"
+          },
+          {
+            "key": "buyCost",
+            "label": "Additional sheet cost",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.yieldPct < 45",
+            "level": "warn",
+            "text": "Yield is below 45%. Check whether parts can rotate (if grain allows), whether a smaller sheet fits, or whether the cut list can be grouped before ordering."
+          },
+          {
+            "when": "m.extraSheets > 0",
+            "level": "info",
+            "text": "You need more sheets than you have on hand. The extra-sheet cost is included in the totals so the quote does not quietly absorb it."
+          },
+          {
+            "when": "m.yieldPct >= 70",
+            "level": "ok",
+            "text": "Good material yield. Confirm grain direction and defects on the actual sheet before cutting."
+          },
+          {
+            "when": "v.grainLock",
+            "level": "info",
+            "text": "Grain lock is on, so parts keep their direction. That is the right choice for visible veneer faces, doors and drawer fronts."
+          }
+        ],
+        "copy": {
+          "title": "KERFQUOTE — SHEET YIELD PLAN",
+          "lines": [
+            "Sheet: {sheetWidth} × {sheetLength} in, {trim} in edge trim, {kerf} in kerf",
+            "Parts: {quantity} × {partWidth} × {partLength} in · grain lock: {grainLock}",
+            "Parts per sheet: {partsPerSheet}",
+            "Sheets needed: {sheetsNeeded} (extra sheets to buy: {extraSheets})",
+            "Material yield: {yieldPct}% · waste {wasteSqFt} sq ft",
+            "Sheet goods cost: {cost}",
+            "Additional sheet cost: {buyCost}"
+          ],
+          "footer": "Grid-based estimate. Confirm part dimensions, sheet size and grain direction before cutting."
+        }
+      }
+    },
+    {
+      "slug": "shop-rate-calculator",
+      "name": "Woodshop Hourly Rate & Overhead Calculator",
+      "navLabel": "Shop Rate Calculator",
+      "navHint": "Overhead, pay and tax load",
+      "cardTitle": "Woodshop Hourly Rate & Overhead Calculator",
+      "cardDescription": "Work out the hourly rate your shop needs to cover rent, tools, overhead, your own pay and tax.",
+      "cardCta": "Set your rate",
+      "icon": "gauge",
+      "seoTitle": "Woodshop Hourly Rate & Overhead Calculator (Free) | KerfQuote",
+      "seoDescription": "Free woodshop hourly rate calculator: recover rent, utilities, owner pay, tool reserve, consumables, profit buffer and tax from realistic billable hours.",
+      "eyebrow": "Free shop-pricing tool",
+      "heroTitle": "Woodshop Hourly Rate & Overhead Calculator",
+      "heroLead": "Find the hourly rate your shop must charge after rent, tools, consumables, your own pay and tax.",
+      "metaPills": [
+        "No sign-up",
+        "Overhead model",
+        "Works on mobile"
+      ],
+      "intro": "A shop rate is not your wage. It is the hourly revenue the business needs to cover fixed costs, replace tools, pay you, absorb consumables and set aside tax. This calculator starts from monthly costs and realistic billable hours, then shows the rate you need to charge.",
+      "formulaTitle": "How the shop rate is calculated",
+      "formulaLead": "The model separates the break-even rate from the target rate so you can see which part of the number comes from cost and which part comes from profit and tax.",
+      "formulas": [
+        {
+          "label": "Annual fixed cost",
+          "code": "(Monthly overhead + Owner pay + Tool reserve) × 12",
+          "note": "Rent, utilities, insurance, software, owner pay and saving for replacement tools."
+        },
+        {
+          "label": "Break-even hourly rate",
+          "code": "Annual fixed cost ÷ (Billable hours per week × Working weeks)",
+          "note": "This is the floor before consumables, profit and tax."
+        },
+        {
+          "label": "Loaded rate before tax",
+          "code": "(Break-even rate × (1 + Consumables %)) × (1 + Profit buffer %)",
+          "note": "Consumables cover blades, glue, sandpaper and finish supplies used on jobs."
+        },
+        {
+          "label": "Target hourly rate",
+          "code": "Loaded rate ÷ (1 − Tax set-aside %)",
+          "note": "Tax is not profit. Setting aside a share of revenue keeps the business whole at year end."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Monthly fixed cost",
+            "Overhead + owner pay + tool reserve",
+            "$2,450 + $3,200 + $250 = $5,900"
+          ],
+          [
+            "Annual fixed cost",
+            "Monthly × 12",
+            "$5,900 × 12 = $70,800"
+          ],
+          [
+            "Annual billable hours",
+            "Weekly billable × Working weeks",
+            "28 × 46 = 1,288 hours"
+          ],
+          [
+            "Break-even rate",
+            "Annual fixed cost ÷ Billable hours",
+            "$70,800 ÷ 1,288 = $54.97"
+          ],
+          [
+            "Consumables load",
+            "Break-even × 8%",
+            "$54.97 × 0.08 = $4.40"
+          ],
+          [
+            "Loaded rate",
+            "($54.97 + $4.40) × 1.15",
+            "$59.37 × 1.15 = $68.27"
+          ],
+          [
+            "Target rate",
+            "$68.27 ÷ (1 − 25%)",
+            "$68.27 ÷ 0.75 = $91.03"
+          ]
+        ]
+      },
+      "howToTitle": "How to set a shop rate you can defend",
+      "steps": [
+        "List every fixed monthly cost: rent, utilities, insurance, software, phone, accounting and loan payments.",
+        "Set an owner draw that pays you for the hours you actually work, not a leftover at year end.",
+        "Add a tool and machine reserve so replacement blades, bearings and eventually a new machine are funded before they fail.",
+        "Count only hours you can bill. Admin, quoting, sharpening and shop cleanup usually do not land on a client invoice.",
+        "Apply consumables, a profit buffer and a tax set-aside, then review the rate every quarter."
+      ],
+      "notes": [
+        {
+          "heading": "Owner draw is not profit",
+          "body": "The owner draw is the pay you take for working in the shop. Profit is what remains after every cost, including that pay, has been covered. Mixing the two hides whether the business can afford to hire help, buy a machine or survive a slow month. Setting a draw line makes the real break-even visible."
+        },
+        {
+          "heading": "Billable hours are smaller than working hours",
+          "body": "A 40-hour week rarely produces 40 billable hours. Quoting, email, material runs, machine setup, sharpening, cleanup and bookkeeping all consume time that a client will not pay for directly. A 24–30 hour billable week is realistic for many one-person shops; using 40 hours in the formula produces a rate that is too low to survive."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should my shop rate include my salary?",
+          "a": "Yes. If the shop rate only covers rent and utilities, the owner is working for whatever is left at year end. Treat your target pay as a fixed monthly cost, then add a separate profit buffer for the risk and reinvestment the business needs."
+        },
+        {
+          "q": "What counts as billable hours?",
+          "a": "Time you can attribute to a specific client job and invoice: cutting, machining, joinery, assembly, finishing and final checks. Quoting, email, material pickup, machine maintenance, shop cleanup and bookkeeping are usually non-billable."
+        },
+        {
+          "q": "How often should I update my shop rate?",
+          "a": "Review it every quarter and whenever rent, insurance, tool costs or your target pay changes. A rate that was right two years ago may no longer cover a new machine loan or higher utility bills."
+        }
+      ],
+      "calc": {
+        "title": "Woodshop Hourly Rate & Overhead Calculator",
+        "subtitle": "Fixed costs, billable hours and a rate that keeps the shop healthy.",
+        "kicker": "Target shop rate",
+        "note": "Use realistic billable hours, not total hours in the week. The result is the hourly revenue your shop must earn.",
+        "presets": [
+          {
+            "key": "one-person-shop",
+            "label": "One-person furniture shop",
+            "values": {
+              "monthlyOverhead": 2450,
+              "ownerDraw": 3200,
+              "machineReserve": 250,
+              "billableHoursWeek": 28,
+              "weeksYear": 46,
+              "consumablesPct": 8,
+              "profitBufferPct": 15,
+              "taxRatePct": 25
+            }
+          },
+          {
+            "key": "two-person-shop",
+            "label": "Two-person cabinet shop",
+            "values": {
+              "monthlyOverhead": 4800,
+              "ownerDraw": 6200,
+              "machineReserve": 900,
+              "billableHoursWeek": 64,
+              "weeksYear": 46,
+              "consumablesPct": 10,
+              "profitBufferPct": 15,
+              "taxRatePct": 25
+            }
+          },
+          {
+            "key": "hobby-to-pro",
+            "label": "Hobby shop going full-time",
+            "values": {
+              "monthlyOverhead": 1150,
+              "ownerDraw": 2600,
+              "machineReserve": 150,
+              "billableHoursWeek": 20,
+              "weeksYear": 44,
+              "consumablesPct": 7,
+              "profitBufferPct": 12,
+              "taxRatePct": 22
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "monthlyOverhead",
+            "label": "Monthly overhead",
+            "type": "number",
+            "default": 2450,
+            "min": 0,
+            "step": 50,
+            "prefix": "$",
+            "hint": "Rent, utilities, insurance, software, phone"
+          },
+          {
+            "key": "ownerDraw",
+            "label": "Owner pay (monthly)",
+            "type": "number",
+            "default": 3200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "machineReserve",
+            "label": "Tool & machine reserve",
+            "type": "number",
+            "default": 250,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "billableHoursWeek",
+            "label": "Billable hours per week",
+            "type": "number",
+            "default": 28,
+            "min": 1,
+            "max": 80,
+            "step": 1,
+            "unit": "h"
+          },
+          {
+            "key": "weeksYear",
+            "label": "Working weeks per year",
+            "type": "number",
+            "default": 46,
+            "min": 20,
+            "max": 52,
+            "step": 1
+          },
+          {
+            "key": "consumablesPct",
+            "label": "Consumables load",
+            "type": "range",
+            "default": 8,
+            "min": 0,
+            "max": 25,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "profitBufferPct",
+            "label": "Profit buffer",
+            "type": "range",
+            "default": 15,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "taxRatePct",
+            "label": "Tax set-aside",
+            "type": "number",
+            "default": 25,
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var monthly=Math.max(0,Number(v.monthlyOverhead))+Math.max(0,Number(v.ownerDraw))+Math.max(0,Number(v.machineReserve));var annualFixed=monthly*12;var hours=Math.max(1,Math.max(0,Number(v.billableHoursWeek))*Math.max(1,Number(v.weeksYear)));var breakEven=annualFixed/hours;var consumables=breakEven*Math.max(0,Number(v.consumablesPct))/100;var loaded=(breakEven+consumables)*(1+Math.max(0,Number(v.profitBufferPct))/100);var tax=Math.min(80,Math.max(0,Number(v.taxRatePct)));var rate=loaded/(1-tax/100);var annualRevenue=rate*hours;var monthlyRevenue=annualRevenue/12;var profitDollars=annualRevenue-annualFixed-consumables*hours-annualRevenue*tax/100;return {hourlyRate:rate,monthlyRevenueTarget:monthlyRevenue,annualBillableHours:hours,breakEvenRate:breakEven,annualFixedCost:annualFixed,consumablesLoad:consumables,profitBufferDollars:(breakEven+consumables)*Math.max(0,Number(v.profitBufferPct))/100,annualRevenueTarget:annualRevenue,profitDollars:profitDollars};",
+        "results": [
+          {
+            "key": "hourlyRate",
+            "label": "Target hourly rate",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Revenue needed per billable hour"
+          },
+          {
+            "key": "monthlyRevenueTarget",
+            "label": "Monthly revenue target",
+            "format": "currency",
+            "digits": 0,
+            "sub": "At the target rate and billable hours"
+          },
+          {
+            "key": "annualBillableHours",
+            "label": "Billable hours / year",
+            "format": "integer",
+            "sub": "Weekly billable × working weeks"
+          },
+          {
+            "key": "breakEvenRate",
+            "label": "Break-even rate",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Before consumables, profit and tax"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "annualFixedCost",
+            "label": "Annual fixed cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "breakEvenRate",
+            "label": "Break-even rate",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "consumablesLoad",
+            "label": "Consumables load per hour",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "profitBufferDollars",
+            "label": "Profit buffer per hour",
+            "format": "currency",
+            "digits": 2
+          },
+          {
+            "key": "annualRevenueTarget",
+            "label": "Annual revenue target",
+            "format": "currency",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.billableHoursWeek > 32 && v.billableHoursWeek < 40",
+            "level": "info",
+            "text": "More than 32 billable hours a week is ambitious for a one-person shop. Quoting, material runs and cleanup still need time."
+          },
+          {
+            "when": "v.profitBufferPct < 10",
+            "level": "warn",
+            "text": "A profit buffer below 10% leaves little room for callbacks, rework or slow weeks. Consider 12–20% for custom work."
+          },
+          {
+            "when": "v.taxRatePct < 20",
+            "level": "info",
+            "text": "Set aside a realistic share for income tax and self-employment tax where it applies. 20–30% is a common planning range."
+          },
+          {
+            "when": "m.hourlyRate > 0",
+            "level": "ok",
+            "text": "Review this rate every quarter and whenever rent, insurance or your target pay changes."
+          }
+        ],
+        "copy": {
+          "title": "KERFQUOTE — SHOP RATE WORKSHEET",
+          "lines": [
+            "Monthly fixed cost: {monthlyOverhead} overhead + {ownerDraw} owner pay + {machineReserve} tool reserve",
+            "Annual billable hours: {annualBillableHours} ({billableHoursWeek} h/week × {weeksYear} weeks)",
+            "Break-even rate: {breakEvenRate}",
+            "Consumables load: {consumablesLoad}",
+            "Target hourly rate: {hourlyRate}",
+            "Monthly revenue target: {monthlyRevenueTarget}"
+          ],
+          "footer": "Rate model only. Adjust for local taxes, benefits and the real share of billable hours in your shop."
+        }
+      }
+    },
+    {
+      "slug": "finish-coverage-calculator",
+      "name": "Wood Finish & Stain Coverage Calculator",
+      "navLabel": "Finish Coverage Calculator",
+      "navHint": "Quarts, coats and cost",
+      "cardTitle": "Wood Finish & Stain Coverage Calculator",
+      "cardDescription": "Estimate quarts of stain, oil, lacquer or poly for any project area, coats and porous wood.",
+      "cardCta": "Estimate finish",
+      "icon": "drop",
+      "seoTitle": "Wood Finish & Stain Coverage Calculator (Free) | KerfQuote",
+      "seoDescription": "Free wood finish coverage calculator: estimate quarts of oil, hardwax, lacquer, water-based poly or shellac for your square footage, coats and wood porosity.",
+      "eyebrow": "Free finishing tool",
+      "heroTitle": "Wood Finish & Stain Coverage Calculator",
+      "heroLead": "Estimate quarts, cost and cost per square foot before you open the can.",
+      "metaPills": [
+        "No sign-up",
+        "5 finish types",
+        "Works on mobile"
+      ],
+      "intro": "Finish is one of the easiest costs to underestimate. A porous end grain or a third coat can absorb far more than the label suggests. This calculator converts project area, coats, wood porosity and finish type into quarts, cost and cost per square foot.",
+      "formulaTitle": "The finish coverage formula",
+      "formulaLead": "Coverage ratings are starting points, not promises. The porosity and waste inputs let you adjust for the wood and the application method.",
+      "formulas": [
+        {
+          "label": "Coated area",
+          "code": "Project area × Coats",
+          "note": "Count faces and edges. A tabletop has a top and a bottom; both may need finish."
+        },
+        {
+          "label": "Effective area",
+          "code": "Coated area × (1 + Porous wood % ÷ 100) × Spray factor",
+          "note": "End grain, open pores and spraying increase material use. Spray adds 20%."
+        },
+        {
+          "label": "Quarts needed",
+          "code": "Ceiling(Raw quarts × 4) ÷ 4",
+          "note": "Raw quarts = Effective area ÷ Coverage per quart × (1 + Waste % ÷ 100). Rounded up to the nearest quarter quart."
+        },
+        {
+          "label": "Cost per square foot",
+          "code": "Finish cost ÷ Project area",
+          "note": "Useful when comparing a wipe-on oil with a lacquer or hardwax schedule."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Coated area",
+            "22 sq ft × 3 coats",
+            "66 sq ft"
+          ],
+          [
+            "Porous adjustment",
+            "66 × (1 + 20%)",
+            "79.2 sq ft"
+          ],
+          [
+            "Coverage at 250 sq ft/qt",
+            "Oil finish label coverage",
+            "79.2 ÷ 250 = 0.317 qt"
+          ],
+          [
+            "Waste allowance",
+            "0.317 × 1.10",
+            "0.349 qt"
+          ],
+          [
+            "Quarts to buy",
+            "Round up to 0.25 qt",
+            "0.50 qt"
+          ],
+          [
+            "Finish cost",
+            "0.50 × $32",
+            "$16.00"
+          ],
+          [
+            "Cost per sq ft",
+            "$16.00 ÷ 22",
+            "$0.73"
+          ]
+        ]
+      },
+      "howToTitle": "How to estimate finish without buying twice",
+      "steps": [
+        "Measure the total area that will actually be coated, including both faces of panels and all visible edges.",
+        "Enter the number of coats from your finish schedule; three coats is common for a durable tabletop.",
+        "Choose the finish type to set the label coverage, then overwrite the price per quart with your local can price.",
+        "Raise the porous wood percentage for end grain, open-pored oak or ash, or any surface that drinks the first coat.",
+        "Check spray if you are spraying; the calculator adds 20% for overspray and gun loss."
+      ],
+      "notes": [
+        {
+          "heading": "Why end grain absorbs so much finish",
+          "body": "End grain exposes open vessels that pull finish deep into the board. A tabletop edge or a leg end can absorb several times the finish of a face grain surface. Sealing end grain with a thin coat or a sanding sealer before the main finish schedule reduces blotching and stops the third coat from disappearing into the wood."
+        },
+        {
+          "heading": "Buying in quarts versus gallons",
+          "body": "A quart is convenient for small projects and for trying a finish, but a large desk or a set of cabinets can need more than a gallon once porosity and waste are counted. The calculator rounds up to the nearest quarter quart so you can match the pack sizes your supplier actually sells. If the result is close to a gallon, compare the gallon price: it is often cheaper per quart, but only if you will use it before it skins over."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many square feet does a quart of stain cover?",
+          "a": "Most wiping stains and oil finishes list roughly 200–300 sq ft per quart on smooth face grain, but porous wood, end grain and multiple coats reduce that quickly. Use the finish type coverage as a starting point and raise the porosity input for open-pored species."
+        },
+        {
+          "q": "Do I need to count both sides of a board?",
+          "a": "Count every surface that receives finish. A tabletop that is finished on both faces, a cabinet door with a finished back and edges, or a panel that will be seen from both sides all add area. Leaving the back unfinished can also cause uneven moisture movement and warping."
+        },
+        {
+          "q": "Why does the calculator round up to a quarter quart?",
+          "a": "Finish is sold in fixed pack sizes, usually pints, quarts and gallons. Rounding up to the nearest quarter quart keeps the estimate useful for shopping and quoting without pretending you can buy exactly 0.349 quarts. Always buy the nearest real pack size available from your supplier."
+        }
+      ],
+      "calc": {
+        "title": "Wood Finish & Stain Coverage Calculator",
+        "subtitle": "Area, coats and wood porosity to quarts and cost.",
+        "kicker": "Finish estimate",
+        "note": "Coverage varies by wood, surface prep and application. Use the waste and porosity inputs to match your real results.",
+        "presets": [
+          {
+            "key": "walnut-desk",
+            "label": "Walnut desk · oil",
+            "values": {
+              "totalArea": 22,
+              "coats": 3,
+              "finishType": "oil",
+              "porousFactor": 20,
+              "wastePct": 10,
+              "pricePerQuart": 32,
+              "spray": false
+            }
+          },
+          {
+            "key": "oak-floor",
+            "label": "Oak floor · water poly",
+            "values": {
+              "totalArea": 320,
+              "coats": 3,
+              "finishType": "waterpoly",
+              "porousFactor": 15,
+              "wastePct": 10,
+              "pricePerQuart": 62,
+              "spray": false
+            }
+          },
+          {
+            "key": "mahogany-cabinet",
+            "label": "Mahogany cabinets · lacquer",
+            "values": {
+              "totalArea": 60,
+              "coats": 4,
+              "finishType": "lacquer",
+              "porousFactor": 30,
+              "wastePct": 15,
+              "pricePerQuart": 28,
+              "spray": true
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "totalArea",
+            "label": "Project area",
+            "type": "number",
+            "default": 22,
+            "min": 1,
+            "step": 1,
+            "unit": "sq ft"
+          },
+          {
+            "key": "coats",
+            "label": "Coats",
+            "type": "number",
+            "default": 3,
+            "min": 1,
+            "max": 8,
+            "step": 1
+          },
+          {
+            "key": "finishType",
+            "label": "Finish type",
+            "type": "select",
+            "default": "oil",
+            "options": [
+              {
+                "value": "oil",
+                "label": "Wipe-on oil (250 sq ft/qt)"
+              },
+              {
+                "value": "hardwax",
+                "label": "Hardwax oil (180 sq ft/qt)"
+              },
+              {
+                "value": "lacquer",
+                "label": "Lacquer (120 sq ft/qt)"
+              },
+              {
+                "value": "waterpoly",
+                "label": "Water-based poly (150 sq ft/qt)"
+              },
+              {
+                "value": "shellac",
+                "label": "Shellac (200 sq ft/qt)"
+              }
+            ]
+          },
+          {
+            "key": "porousFactor",
+            "label": "Porous wood / end grain",
+            "type": "range",
+            "default": 20,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "%",
+            "hint": "Extra absorption for open pores and end grain"
+          },
+          {
+            "key": "wastePct",
+            "label": "Waste allowance",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 30,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "pricePerQuart",
+            "label": "Price per quart",
+            "type": "number",
+            "default": 32,
+            "min": 0,
+            "step": 1,
+            "prefix": "$",
+            "hint": "Override with your local can price"
+          },
+          {
+            "key": "spray",
+            "label": "Spray application",
+            "type": "checkbox",
+            "default": false,
+            "hint": "Adds 20% material for overspray and gun loss."
+          }
+        ],
+        "compute": "var area=Math.max(0,Number(v.totalArea)),coats=Math.max(1,Math.round(Number(v.coats)));var map={oil:250,hardwax:180,lacquer:120,waterpoly:150,shellac:200};var coverage=map[v.finishType]||250;var porous=Math.max(0,Number(v.porousFactor))/100;var waste=Math.max(0,Number(v.wastePct))/100;var spray=v.spray?1.2:1;var coated=area*coats;var effective=coated*(1+porous)*spray;var rawQuarts=coverage>0?effective/coverage*(1+waste):0;var quarts=Math.ceil(rawQuarts*4)/4;var cost=quarts*Math.max(0,Number(v.pricePerQuart));var costPerSqFt=area>0?cost/area:0;var sqFtPerQuart=quarts>0?coated/quarts:0;return {quarts:quarts,cost:cost,costPerSqFt:costPerSqFt,sqFtPerQuart:sqFtPerQuart,coatedArea:coated,effectiveArea:effective,rawQuarts:rawQuarts,coveragePerQuart:coverage};",
+        "results": [
+          {
+            "key": "quarts",
+            "label": "Finish to buy",
+            "format": "number",
+            "digits": 2,
+            "sub": "Quarts, rounded up to the next quarter"
+          },
+          {
+            "key": "cost",
+            "label": "Finish cost",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Quarts × price per quart"
+          },
+          {
+            "key": "costPerSqFt",
+            "label": "Cost per sq ft",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Per square foot of project area"
+          },
+          {
+            "key": "sqFtPerQuart",
+            "label": "Coated sq ft per quart",
+            "format": "number",
+            "digits": 1,
+            "sub": "After porosity and waste"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "coatedArea",
+            "label": "Coated area (sq ft)",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "effectiveArea",
+            "label": "Effective area after porosity",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "rawQuarts",
+            "label": "Raw quarts before rounding",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "quarts",
+            "label": "Quarts to buy",
+            "format": "number",
+            "digits": 2
+          },
+          {
+            "key": "cost",
+            "label": "Finish cost",
+            "format": "currency",
+            "digits": 2
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.porousFactor >= 35",
+            "level": "info",
+            "text": "High porosity selected. Seal end grain first and expect the first coat to disappear; the estimate already includes the extra absorption."
+          },
+          {
+            "when": "v.spray",
+            "level": "info",
+            "text": "Spraying adds 20% material for overspray and gun loss. Mask more than you think you need and keep the booth extraction running."
+          },
+          {
+            "when": "v.wastePct > 15",
+            "level": "warn",
+            "text": "A high waste allowance is worth a second look. It is reasonable for rough surfaces or unfamiliar products, but on a smooth project it may be padding."
+          },
+          {
+            "when": "m.quarts > 0",
+            "level": "ok",
+            "text": "Buy the nearest real pack size your supplier sells. Keep the batch and reducer information with the project notes."
+          }
+        ],
+        "copy": {
+          "title": "KERFQUOTE — FINISH COVERAGE ESTIMATE",
+          "lines": [
+            "Project area: {totalArea} sq ft · {coats} coats · finish: {finishType}",
+            "Porous adjustment: {porousFactor}% · waste: {wastePct}% · spray: {spray}",
+            "Coated area: {coatedArea} sq ft",
+            "Finish to buy: {quarts} quarts",
+            "Estimated finish cost: {cost} ({costPerSqFt} per sq ft)",
+            "Coverage achieved: {sqFtPerQuart} coated sq ft per quart"
+          ],
+          "footer": "Estimates use label coverage and your porosity and waste inputs. Confirm on a sample board before buying a full gallon."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "board foot calculator for lumber cost",
+    "plywood sheet yield calculator",
+    "woodshop hourly rate calculator",
+    "wood finish coverage calculator",
+    "cutting board lumber cost spreadsheet",
+    "custom furniture material takeoff template",
+    "woodworking quote template excel",
+    "hardwood lumber cost calculator",
+    "plywood cut list waste calculator",
+    "furniture maker pricing formula",
+    "wood stain coverage per square foot",
+    "small woodshop overhead calculator",
+    "lumber board feet conversion chart",
+    "custom cabinet material and labor quote",
+    "woodworking project profit margin calculator"
+  ],
+  "guides": [
+    "board-foot-lumber-cost-guide",
+    "plywood-sheet-yield-cut-plan"
+  ]
+}

@@ -1,0 +1,16 @@
+:root {
+  --bg: #F8F6F1;
+  --surface: #FFFFFF;
+  --ink: #1C2420;
+  --accent: #1B4D3E;
+  --accent-soft: #E6F2EE;
+  --secondary: #9A4A20;
+  --accent-hover: #174134;
+  --secondary-soft: #F1E6E0;
+  --muted: #747874;
+  --line: rgba(28, 36, 32, 0.10);
+  --line-strong: rgba(28, 36, 32, 0.18);
+  --dark: #151B18;
+  --dark-soft: #282D2A;
+  --cream: #FBF9F6;
+}
