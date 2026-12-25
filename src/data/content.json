@@ -6,7 +6,7 @@
   "tagline": "Woodworking Material Takeoff & Custom Build Quoting",
   "siteUrl": "https://kerfquote.github.io",
   "basePath": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-46WBQ88YC9",
   "priceUsd": 15,
   "checkoutUrl": "https://www.creem.io/payment/prod_3bNot0Z2x3RSqnXHdB44SA",
   "supportEmail": "lshizhen56@gmail.com",
@@ -2039,5 +2039,7 @@
   "guides": [
     "board-foot-lumber-cost-guide",
     "plywood-sheet-yield-cut-plan"
-  ]
+  ],
+  "ga4PropertyId": "571618927",
+  "gscVerification": "9umnhZiKDB9FhoJ5s39AcPWC6lGtesngOYpNX484Cco"
 }
