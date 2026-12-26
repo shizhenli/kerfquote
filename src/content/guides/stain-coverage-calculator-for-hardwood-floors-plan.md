@@ -1,6 +1,6 @@
 ---
-title: "Stain Coverage Calculator For Hardwood Floors Plan"
-seoTitle: "Stain Coverage Calculator For Hardwood Floors Plan"
+title: "Stain Coverage Calculator for Hardwood Floors: Planning Guide"
+seoTitle: "Stain Coverage Calculator for Hardwood Floors | KerfQuote"
 description: "Running out of stain halfway across a living room floor leaves an ugly lap line that can only be fixed by resanding the entire board. A reliable stain..."
 keyword: "stain coverage calculator for hardwood floors"
 publishDate: 2026-12-26
@@ -22,7 +22,7 @@ Running out of stain halfway across a living room floor leaves an ugly lap line 
 
 <figure class="guide-figure">
   <img src="/images/guides/stain-coverage-calculator-for-hardwood-floors-plan-chart.svg" alt="Stain Coverage Calculator For Hardwood Floors Plan: stain coverage calculator for hardwood floors benchmark infographic" loading="lazy" width="1200" height="640" />
-  <figcaption>Stain Coverage Calculator For Hardwood Floors Plan</figcaption>
+  <figcaption>Stain Coverage Calculator for Hardwood Floors: Planning Guide</figcaption>
 </figure>
 
 
